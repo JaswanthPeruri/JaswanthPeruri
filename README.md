@@ -1,283 +1,217 @@
 <!-- ========================================= -->
-<!--              HEADER SECTION               -->
+<!--            PREMIUM GITHUB PROFILE          -->
 <!-- ========================================= -->
 
 <h1 align="center">
-Hi 👋, I'm Jaswanth Peruri
+  Hi 👋, I'm <span style="color:#00C6FF;">Jaswanth Peruri</span>
 </h1>
 
 <h3 align="center">
-Computer Science Engineering Student | Java Developer | AI & ML Enthusiast | Full Stack Learner
+💻 Computer Science Engineering Student | ☕ Java Developer | 🤖 AI & ML Enthusiast | 🚀 Full Stack Learner
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Java+Developer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Web+Developer;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Welcome+to+My+GitHub+Profile!;Computer+Science+Engineering+Student;Java+Developer;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Web+Developer;Always+Learning+New+Technologies" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=JaswanthPeruri&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
 ---
 
-<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
 
-# 💫 About Me
+# 🚀 About Me
 
-🎓 B.Tech Computer Science Engineering Student
+<img align="right" width="330" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
 
-💻 Passionate about Software Development
+```java
+public class JaswanthPeruri {
 
-🌱 Currently Learning
+    String role = "Computer Science Engineering Student";
 
-- Data Structures & Algorithms
-- Full Stack Development
-- Machine Learning
-- System Design
+    String college = "GMR Institute of Technology";
 
-🚀 Interested In
+    String[] languages = {
+        "Java",
+        "Python",
+        "C",
+        "PHP",
+        "JavaScript"
+    };
 
-- Artificial Intelligence
-- Backend Development
-- Problem Solving
-- Open Source
+    String[] interests = {
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "Backend Development",
+        "Open Source"
+    };
 
-⚡ Fun Fact
+    String motto = "Code • Learn • Build • Repeat";
+}
+```
 
-> I love turning ideas into real-world applications.
+✨ Passionate about building real-world software.
+
+💡 Interested in Artificial Intelligence and Full Stack Development.
+
+📚 Constantly improving problem-solving and development skills.
+
+🚀 Exploring modern technologies and open-source projects.
 
 ---
 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
+
 # 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
 
 <a href="https://github.com/JaswanthPeruri">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+<a href="YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="YOUR_PORTFOLIO">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
 </p>
 
 ---
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
 
 # 💻 Tech Stack
 
-### Programming Languages
+## 👨‍💻 Programming Languages
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp"/>
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,java,python,php,javascript,mysql&perline=6"/>
 </p>
 
-### Frontend
+## 🎨 Frontend
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react"/>
 </p>
 
-### Backend
+## ⚙ Backend
 
-<p>
-
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
+</p>
+
+## 🛠 Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,mysql,vscode"/>
+
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 
 </p>
 
-### Database
+## 📚 Core Subjects
 
-<p>
+<p align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql"/>
+<img src="https://img.shields.io/badge/DBMS-blue?style=for-the-badge"/>
 
-</p>
+<img src="https://img.shields.io/badge/Operating%20Systems-green?style=for-the-badge"/>
 
-### AI / ML
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva"/>
+<img src="https://img.shields.io/badge/Computer%20Networks-orange?style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
-
-### 🤖 AI-Based Gender Detection System
-
-✔ Computer Vision
-
-✔ Face Detection
-
-✔ Machine Learning
-
-✔ Real-time Prediction
-
----
-
-### 🌐 Personal Portfolio Website
-
-✔ Responsive Design
-
-✔ React
-
-✔ Modern UI
-
-✔ Interactive Animations
-
----
-
-### 🚨 Smart Surveillance System
-
-✔ Python
-
-✔ OpenCV
-
-✔ Flask
-
-✔ Motion Detection
-
-✔ Real-time Alerts
-
----
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
 
 # 🏆 Achievements
 
-🏅 Solved **180+ Problems** on LeetCode
+<div align="center">
 
-🏅 Solved **240+ Problems** on CodeChef
+🥇 Solved **180+ Problems** on **LeetCode**
 
-🏅 NPTEL Certified
+🥈 Solved **240+ Problems** on **CodeChef**
 
-🏅 AI & ML Internship Completed
+🎓 NPTEL Certified
+
+🤖 AI & Machine Learning Internship Completed
+
+💻 Passionate Open Source Learner
+
+</div>
 
 ---
 
-# 📊 GitHub Stats
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
+
+# 💻 Coding Profiles
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JaswanthPeruri&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaswanthPeruri&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=JaswanthPeruri&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 GitHub Activity Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JaswanthPeruri&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/JaswanthPeruri/JaswanthPeruri/output/github-contribution-grid-snake.svg">
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=JaswanthPeruri&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</p>
-
----
-
-# 📚 Currently Learning
-
-✅ Advanced Java
-
-✅ Spring Boot
-
-✅ Data Structures & Algorithms
-
-✅ Machine Learning
-
-✅ System Design
-
----
-
-# 📅 Coding Platforms
-
-<p>
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
+<a href="YOUR_LEETCODE">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-brown?style=for-the-badge&logo=codechef"/>
+<a href="YOUR_CODECHEF">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef"/>
 </a>
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-green?style=for-the-badge&logo=hackerrank"/>
+<a href="YOUR_HACKERRANK">
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<a href="https://github.com/JaswanthPeruri">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </p>
 
 ---
 
-# 💬 Quote
+<p align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212750663-84c17256-338e-44a8-9f43-fc6db8e8f9f5.gif" width="100%">
+</p>
 
-> "Code. Learn. Build. Repeat."
-
----
+# 💬 Developer Quote
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=JaswanthPeruri&label=Profile+Views&color=0e75b6&style=flat"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 </p>
 
 ---
 
-<h3 align="center">
+<h2 align="center">
+💙 Thank You for Visiting My Profile 💙
+</h2>
 
-⭐ Thanks for visiting my profile ⭐
+<p align="center">
 
-</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Happy+Coding!;Keep+Learning!;Build+Amazing+Things!;See+You+Again!"/>
+
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer"/>
